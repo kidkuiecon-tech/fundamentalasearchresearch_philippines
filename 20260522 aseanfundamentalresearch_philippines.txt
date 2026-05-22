@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Philippines Fiscal Policy and Budget Summary Report</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { 
+            font-family: 'Sarabun', sans-serif; 
+            background-color: #f8fafc; 
+            color: #0f172a; 
+        }
+        .section-card { 
+            @apply bg-white rounded-3xl shadow-sm border border-slate-100 overflow-hidden mb-8 transition-all hover:shadow-md; 
+        }
+        .metric-card { 
+            @apply p-5 rounded-2xl border border-slate-100 bg-slate-50 flex flex-col justify-between transition-all hover:border-indigo-100 hover:bg-white; 
+        }
+        .risk-badge {
+            @apply px-3 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider inline-flex items-center justify-center;
+        }
+        
+        /* Interactive Tabs and custom design tokens */
+        .tab-btn.active {
+            @apply bg-indigo-600 text-white shadow-lg shadow-indigo-100;
+        }
+        .tab-btn:not(.active) {
+            @apply bg-slate-100 text-slate-600 hover:bg-slate-200;
+        }
+
+        /* Enhanced CTA Styles */
+        .cta-container { 
+            @apply bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 text-white rounded-3xl p-8 md:p-12 shadow-2xl relative overflow-hidden; 
+        }
+        .cta-glow { 
+            @apply absolute -top-24 -right-24 w-80 h-80 bg-indigo-500/10 rounded-full blur-3xl; 
+        }
+        
+        .btn-cta-primary { 
+            @apply flex items-center justify-center px-8 py-4 bg-indigo-600 hover:bg-indigo-500 text-white text-base font-bold rounded-2xl transition-all shadow-lg hover:shadow-indigo-500/20 hover:-translate-y-0.5 active:translate-y-0 w-full md:w-auto text-center; 
+        }
+        .btn-cta-secondary { 
+            @apply flex items-center justify-center px-8 py-4 bg-slate-800 hover:bg-slate-700 text-white text-base font-bold rounded-2xl transition-all shadow-lg hover:shadow-slate-800/20 hover:-translate-y-0.5 active:translate-y-0 w-full md:w-auto text-center border border-slate-700; 
+        }
+
+        /* Hide scrollbars for chrome/safari */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        /* Hide scrollbars for IE/Edge/Firefox */
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="p-3 md:p-8 bg-slate-50">
+
+    <div class="max-w-6xl mx-auto">
+        <!-- Header -->
+        <header class="bg-gradient-to-r from-slate-950 via-slate-900 to-indigo-950 p-8 md:p-12 rounded-3xl text-white mb-8 relative overflow-hidden shadow-xl border border-slate-800">
+            <div class="relative z-10">
+                <div class="flex items-center gap-2 mb-3">
+                    <span class="px-3 py-1 bg-amber-500/10 border border-amber-500/30 text-amber-400 font-bold text-[10px] tracking-widest rounded-full uppercase italic">
+                        ASEAN-6 Fiscal Monitor
+                    </span>
+                    <span class="w-1.5 h-1.5 rounded-full bg-rose-500 animate-pulse"></span>
+                    <span class="text-xs text-slate-400 font-medium">FY2026 Update</span>
+                </div>
+                <h1 class="text-3xl md:text-5xl font-black mb-4 tracking-tight leading-tight">
+                    ฟิลิปปินส์: <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 via-amber-300 to-indigo-300">Growth-Oriented Budgeting</span>,<br class="hidden md:inline"> Infrastructure Push & Debt Normalization
+                </h1>
+                <p class="text-slate-300 max-w-3xl text-sm md:text-base leading-relaxed font-light">
+                    วิเคราะห์ยุทธศาสตร์การคลังฟิลิปปินส์ภายใต้รัฐบาลประธานาธิบดี เฟอร์ดินานด์ มาร์กอส จูเนียร์ (Ferdinand Marcos Jr.) การขับเคลื่อนงบประมาณผ่านกฎหมาย GAA แผนการลงทุนโครงสร้างพื้นฐาน และความท้าทายในการรักษาความยั่งยืนของหนี้สาธารณะ
+                </p>
+            </div>
+            <!-- Country Flag Abstract Decorative Background -->
+            <div class="absolute -right-20 -bottom-20 w-80 h-80 bg-indigo-500/10 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="absolute right-4 bottom-4 opacity-5 pointer-events-none">
+                <svg width="240" height="120" viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M0 0H240V60H0V0Z" fill="white"/>
+                    <path d="M0 60H240V120H0V60Z" fill="#CE1126"/>
+                    <path d="M0 0H240V60H0V0Z" fill="#0038A8"/>
+                    <path d="M0 0L100 60L0 120V0Z" fill="white"/>
+                    <circle cx="35" cy="60" r="15" fill="#FCD116"/>
+                </svg>
+            </div>
+        </header>
+
+        <!-- 4.3.1 Fiscal Strategy and Policy Direction -->
+        <section class="section-card">
+            <div class="p-6 md:p-8 border-b border-slate-100 bg-slate-50/50 flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+                <div>
+                    <span class="text-xs text-indigo-600 font-bold uppercase tracking-wider">SECTION 4.3.1</span>
+                    <h2 class="text-2xl font-bold text-slate-800 mt-1">ยุทธศาสตร์การคลังและทิศทางนโยบาย (Fiscal Strategy)</h2>
+                </div>
+                <div class="bg-amber-50 border border-amber-100 px-4 py-2 rounded-xl text-xs font-semibold text-amber-800">
+                    ยุทธศาสตร์หลัก: <span class="italic font-bold">"Growth can help restore debt sustainability"</span>
+                </div>
+            </div>
+            
+            <div class="p-6 md:p-8">
+                <div class="grid md:grid-cols-3 gap-8 mb-8">
+                    <div class="md:col-span-2 space-y-4 text-slate-600 leading-relaxed text-sm md:text-base">
+                        <p>
+                            ฟิลิปปินส์ดำเนินนโยบายการคลังในลักษณะ <strong class="text-slate-900">Growth-oriented Fiscal Strategy</strong> โดยใช้งบประมาณภาครัฐเป็นเครื่องมือสำคัญในการรักษาโมเมนตัมการเติบโต สนับสนุนการลงทุนในโครงสร้างพื้นฐาน และยกระดับบริการสาธารณะ ภายใต้รัฐบาลของ <strong class="text-slate-900">President Ferdinand Marcos Jr.</strong> ทิศทางการคลังเน้นการขยายศักยภาพเศรษฐกิจผ่านการลงทุนภาครัฐ โดยเฉพาะด้านโครงสร้างพื้นฐาน การศึกษา สุขภาพ และการขนส่ง ซึ่งเป็นปัจจัยสำคัญต่อการเพิ่มผลิตภาพในระยะกลาง
+                        </p>
+                        <div class="p-4 bg-slate-50 rounded-xl border-l-4 border-slate-400">
+                            <span class="text-xs font-bold text-slate-500 uppercase">เปรียบเทียบเชิงนโยบาย: ฟิลิปปินส์ vs มาเลเซีย</span>
+                            <p class="text-xs mt-1 text-slate-600">
+                                ในขณะที่ <strong class="text-slate-900">มาเลเซีย</strong> เน้นการปรับลดการใช้จ่ายเพื่อควบคุมสถานะทางการคลัง (Fiscal Consolidation) อย่างชัดเจน แต่ <strong class="text-slate-900">ฟิลิปปินส์</strong> ยอมรับการขาดดุลการคลังในระดับค่อนข้างสูงเพื่อรักษาแรงส่งของเศรษฐกิจและลงทุนในระยะยาว โดยหวังให้ผลตอบแทนจากการเติบโตทางเศรษฐกิจช่วยฟื้นฟูเสถียรภาพหนี้คืนมา
+                            </p>
+                        </div>
+                    </div>
+                    <div class="bg-indigo-50/40 p-6 rounded-2xl border border-indigo-100 flex flex-col justify-between">
+                        <div>
+                            <span class="text-[10px] text-indigo-600 font-bold uppercase tracking-wider block mb-1">วงเงินงบประมาณรวม (GAA FY2026)</span>
+                            <h3 class="text-3xl font-extrabold text-indigo-950">PHP 6.793 ล้านล้าน</h3>
+                            <p class="text-xs text-slate-500 mt-1">คิดเป็นประมาณ <strong class="text-indigo-900">22.0% ของ GDP</strong></p>
+                            <p class="text-xs text-emerald-600 font-bold mt-2 flex items-center gap-1">
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path></svg>
+                                เพิ่มขึ้น 7.4% YoY จากปีก่อน
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-indigo-100/60 text-[11px] text-slate-500 leading-snug">
+                            ลงนามประกาศใช้เป็นกฎหมายเมื่อวันที่ <strong class="text-slate-700">5 ม.ค. 2026</strong> ภายใต้ General Appropriations Act (GAA) FY2026
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interactive Explorer: Appropriation vs Cash-based -->
+                <div class="bg-slate-100/80 p-2 rounded-2xl mb-6 flex gap-2">
+                    <button onclick="switchBudgetView('appropriation')" id="btn-appropriation" class="tab-btn active flex-1 py-3 text-xs md:text-sm font-bold rounded-xl transition-all">
+                        มิติที่ 1: การอนุมัติงบ (Appropriation / GAA)
+                    </button>
+                    <button onclick="switchBudgetView('cashbased')" id="btn-cashbased" class="tab-btn flex-1 py-3 text-xs md:text-sm font-bold rounded-xl transition-all">
+                        มิติที่ 2: งบกระแสเงินสด (Cash-based Fiscal Program)
+                    </button>
+                </div>
+
+                <!-- View 1: Appropriation Structure -->
+                <div id="view-appropriation" class="space-y-6">
+                    <div class="grid md:grid-cols-4 gap-4">
+                        <div class="metric-card">
+                            <span class="text-[10px] text-slate-400 font-bold uppercase tracking-wider">Programmed New</span>
+                            <div class="my-2">
+                                <span class="text-2xl font-extrabold text-indigo-950">PHP 4.403T</span>
+                                <span class="text-xs text-slate-500 block">ล้านล้านเปโซ</span>
+                            </div>
+                            <span class="text-[10px] text-slate-500 leading-tight">งบประมาณใหม่ที่ต้องผ่านการอนุมัติรายปี สะท้อนการจัดลำดับความสำคัญโดยตรง</span>
+                        </div>
+                        <div class="metric-card">
+                            <span class="text-[10px] text-amber-600 font-bold uppercase tracking-wider">Automatic Appropriations</span>
+                            <div class="my-2">
+                                <span class="text-2xl font-extrabold text-amber-600">PHP 2.390T</span>
+                                <span class="text-xs text-slate-500 block">ล้านล้านเปโซ</span>
+                            </div>
+                            <span class="text-[10px] text-slate-500 leading-tight">มีกฎหมายรองรับอยู่แล้ว เช่น Debt Service, NTA และ BARMM Block Grant</span>
+                        </div>
+                        <div class="metric-card bg-indigo-50/50 border-indigo-100">
+                            <span class="text-[10px] text-indigo-700 font-bold uppercase tracking-wider">Total National Budget</span>
+                            <div class="my-2">
+                                <span class="text-2xl font-extrabold text-indigo-800">PHP 6.793T</span>
+                                <span class="text-xs text-slate-500 block">ล้านล้านเปโซ</span>
+                            </div>
+                            <span class="text-[10px] text-indigo-900 leading-tight font-medium">วงเงินรวมที่ประกาศลงนามเป็นกฎหมาย GAA FY2026 (คิดเป็น 22% ของ GDP)</span>
+                        </div>
+                        <div class="metric-card">
+                            <span class="text-[10px] text-slate-400 font-bold uppercase tracking-wider">Unprogrammed Appropriations</span>
+                            <div class="my-2">
+                                <span class="text-2xl font-extrabold text-slate-700">PHP 150.9B</span>
+                                <span class="text-xs text-slate-500 block">พันล้านเปโซ</span>
+                            </div>
+                            <span class="text-[10px] text-slate-500 leading-tight">งบสำรองใช้แบบมีเงื่อนไข (Standby Authority) เมื่อมีรายได้เพิ่มเติมจริง</span>
+                        </div>
+                    </div>
+                    
+                    <div class="p-5 bg-amber-50 rounded-2xl border border-amber-100 text-xs text-amber-900 leading-relaxed">
+                        <strong class="font-bold flex items-center gap-1.5 text-amber-950 mb-1">
+                            <svg class="w-4 h-4 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+                            ข้อสังเกตเชิงโครงสร้าง (Structural Insight):
+                        </strong>
+                        ฟิลิปปินส์มีสัดส่วนรายจ่ายผูกพันตามกฎหมาย (Automatic Appropriations) ค่อนข้างสูงถึง <strong class="font-bold">หนึ่งในสาม</strong> ของวงเงินงบประมาณรวม สะท้อนว่าพื้นที่ในการจัดสรรงบประมาณใหม่ของรัฐบาลถูกจำกัด (Fiscal Rigidity) จากรายการดอกเบี้ยจ่าย, เงินโอนให้รัฐบาลท้องถิ่น และกองทุนสนับสนุน BARMM ในมินดาเนา 
+                    </div>
+                </div>
+
+                <!-- View 2: Cash-based Program (Initially Hidden) -->
+                <div id="view-cashbased" class="hidden space-y-6">
+                    <div class="grid md:grid-cols-4 gap-4">
+                        <div class="metric-card">
+                            <span class="text-[10px] text-emerald-600 font-bold uppercase tracking-wider">Revenues (รายได้คาดการณ์)</span>
+                            <div class="my-2">
+                                <span class="text-2xl font-extrabold text-emerald-600">PHP 4.983T</span>
+                                <span class="text-xs text-slate-500 block">ล้านล้านเปโซ</span>
+                            </div>
+                            <span class="text-[10px] text-slate-500 leading-tight">คิดเป็นประมาณ <strong class="text-emerald-800">16.2% ของ GDP</strong> พึ่งพารายได้จากภาษีอากรเป็นหลัก</span>
+                        </div>
+                        <div class="metric-card">
+                            <span class="text-[10px] text-slate-400 font-bold uppercase tracking-wider">Disbursements (รายจ่ายเบิกจริง)</span>
+                            <div class="my-2">
+                                <span class="text-2xl font-extrabold text-slate-700">PHP 6.630T</span>
+                                <span class="text-xs text-slate-500 block">ล้านล้านเปโซ</span>
+                            </div>
+                            <span class="text-[10px] text-slate-500 leading-tight">คิดเป็นประมาณ <strong class="text-slate-800">21.5% ของ GDP</strong> ซึ่งน้อยกว่าวงเงินที่ได้รับอนุมัติใน GAA</span>
+                        </div>
+                        <div class="metric-card bg-rose-50 border-rose-100 text-rose-900">
+                            <span class="text-[10px] text-rose-700 font-bold uppercase tracking-wider">Fiscal Deficit (ขาดดุล)</span>
+                            <div class="my-2">
+                                <span class="text-2xl font-extrabold text-rose-700">-PHP 1.647T</span>
+                                <span class="text-xs text-rose-600 block">ล้านล้านเปโซ</span>
+                            </div>
+                            <span class="text-[10px] text-rose-800 leading-tight font-medium">ขาดดุลการคลังระดับสูงที่ประมาณ <strong class="text-rose-950">5.3% ของ GDP</strong></span>
+                        </div>
+                        <div class="metric-card">
+                            <span class="text-[10px] text-slate-400 font-bold uppercase tracking-wider">Interest Payments (ดอกเบี้ยจ่าย)</span>
+                            <div class="my-2">
+                                <span class="text-2xl font-extrabold text-slate-700">PHP 950.0B</span>
+                                <span class="text-xs text-slate-500 block">พันล้านเปโซ</span>
+                            </div>
+                            <span class="text-[10px] text-slate-500 leading-tight">คิดเป็นสูงถึง <strong class="text-slate-800">14.3% ของรายจ่ายรวม</strong> สะท้อนความกดดันด้านภาระหนี้</span>
+                        </div>
+                    </div>
+                    
+                    <div class="p-5 bg-slate-50 rounded-2xl border border-slate-200 text-xs text-slate-600 leading-relaxed">
+                        <strong class="font-bold text-slate-800 block mb-1">ทำไมตัวเลขงบประมาณในมิติแรก (GAA) และมิติที่สอง (Cash-based) จึงไม่เท่ากัน?</strong>
+                        เนื่องจากยอดวงเงินที่ได้รับอนุมัติตามกฎหมาย (Appropriation) เป็นการจำกัดขอบเขตอำนาจสูงสุดในการก่อหนี้ผูกพัน แต่งบกระแสเงินสด (Cash-based Program) แสดงตัวเลขรายจ่ายจริงที่คาดว่าจะเบิกจ่ายได้ทันทีในปีงบประมาณนั้นๆ ซึ่งรวมถึงการจัดซื้อและส่งมอบโครงการจริงที่ล่าช้าข้ามปี
+                    </div>
+                </div>
+
+                <!-- Critique Section -->
+                <div class="mt-8 pt-6 border-t border-slate-100">
+                    <h4 class="text-sm font-bold text-slate-800 mb-4 flex items-center gap-2">
+                        <svg class="w-4 h-4 text-rose-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+                        คุณภาพของงบประมาณและการอภิปรายในสังคม (Spending Quality Debate)
+                    </h4>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="p-5 bg-red-50/50 rounded-2xl border border-red-100/60">
+                            <span class="text-[10px] text-red-600 font-bold uppercase tracking-wider block mb-1">Reuters Assessment</span>
+                            <p class="text-xs text-slate-600 leading-relaxed">
+                                มองว่าการลงนามประกาศใช้กฎหมายงบประมาณ FY2026 เกิดขึ้นท่ามกลางข้อกล่าวหาเรื่องความโปร่งใส คอร์รัปชัน ในโครงการก่อสร้างงานโยธาสาธารณะและการจัดการน้ำท่วม (Public Works / Flood-control Projects)
+                            </p>
+                        </div>
+                        <div class="p-5 bg-amber-50/30 rounded-2xl border border-amber-100/50">
+                            <span class="text-[10px] text-amber-700 font-bold uppercase tracking-wider block mb-1">IBON Foundation (Independent Research)</span>
+                            <p class="text-xs text-slate-600 leading-relaxed">
+                                ชี้ว่าโครงสร้างงบประมาณยังมีลักษณะแบบ "Pork-barrel", งบดุลพินิจ (Discretionary Funds) และระบบการเมืองแบบพวกพ้องเอื้อประโยชน์ (Patronage Politics) ซึ่งมีการกระจายงบไปตามเขตการเมืองของนักการเมืองมากกว่าความจำเป็นทางเศรษฐกิจจริง
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4.3.2 Budget System & 4.3.3 Budgeting Timeline -->
+        <section class="section-card">
+            <div class="p-6 md:p-8 border-b border-slate-100 bg-slate-50/50">
+                <span class="text-xs text-indigo-600 font-bold uppercase tracking-wider">SECTION 4.3.2 & 4.3.3</span>
+                <h2 class="text-2xl font-bold text-slate-800 mt-1">ระบบงบประมาณและปฏิทินการคลัง (Budgeting System & Timeline)</h2>
+            </div>
+            
+            <div class="p-6 md:p-8 grid md:grid-cols-3 gap-8">
+                <!-- Left: Budget System Overview -->
+                <div class="space-y-4 text-slate-600 text-sm leading-relaxed">
+                    <h3 class="font-bold text-slate-800 text-base">การปฏิรูประบบสถาบัน</h3>
+                    <p>
+                        ระบบดั้งเดิมของฟิลิปปินส์เน้นการจัดสรรงบประมาณแบบแยกรายการ (<strong class="text-slate-900">Line-item Appropriations</strong>) ผ่านกฎหมายงบประมาณรายปี (GAA) ปัจจุบันกระทรวงงบประมาณและการจัดการ (<strong class="text-slate-900">DBM</strong>) พยายามปฏิรูปไปสู่การจัดทำงบอิงผลงานมากขึ้น (<strong class="text-slate-900">Performance-informed Budgeting</strong>)
+                    </p>
+                    <div class="space-y-2 mt-4">
+                        <span class="text-xs font-semibold text-slate-700 uppercase block">หมวดรายจ่ายหลักในการบริหาร:</span>
+                        <div class="grid grid-cols-2 gap-2 text-xs">
+                            <div class="p-2.5 bg-slate-100 rounded-xl text-center font-medium">ค่าบุคลากร (Personnel Services)</div>
+                            <div class="p-2.5 bg-slate-100 rounded-xl text-center font-medium">ค่าดำเนินงาน (MOOE)</div>
+                            <div class="p-2.5 bg-slate-100 rounded-xl text-center font-medium">รายจ่ายลงทุน (Capital Outlays)</div>
+                            <div class="p-2.5 bg-slate-100 rounded-xl text-center font-medium">รายจ่ายการเงิน (Financial Exp.)</div>
+                        </div>
+                    </div>
+                    <div class="p-4 bg-indigo-50/50 rounded-2xl border border-indigo-100 text-xs">
+                        <strong class="text-indigo-950 font-bold block mb-1">การโอนงบให้ท้องถิ่น (Fiscal Decentralization)</strong>
+                        ทำผ่านกลไกภาษีปันส่วน <strong class="text-indigo-900">National Tax Allotment (NTA)</strong> ตามประมวลกฎหมายท้องถิ่น ทำให้ขีดความสามารถและความโปร่งใสในระดับเทศบาลกลายเป็นตัวแปรสำคัญต่อประสิทธิภาพงบประมาณรวม
+                    </div>
+                </div>
+
+                <!-- Right: Timeline Block -->
+                <div class="md:col-span-2 space-y-6">
+                    <div class="flex justify-between items-center mb-2">
+                        <h3 class="font-bold text-slate-800 text-base">วงจรงบประมาณรายปี (Budget Cycle)</h3>
+                        <span class="text-xs text-indigo-600 font-bold italic">ปีงบประมาณ: มกราคม – ธันวาคม (สอดคล้องปีปฏิทิน)</span>
+                    </div>
+
+                    <!-- Timeline flow -->
+                    <div class="relative pl-4 space-y-4">
+                        <div class="absolute left-6 top-2 bottom-2 w-0.5 bg-slate-200"></div>
+
+                        <!-- Step 1 -->
+                        <div class="relative pl-10">
+                            <div class="absolute left-0 top-1 w-4 h-4 rounded-full bg-slate-400 border-4 border-white shadow-sm"></div>
+                            <div class="flex items-center gap-2">
+                                <span class="text-xs font-bold text-slate-500 bg-slate-100 px-2 py-0.5 rounded">ม.ค. - มี.ค.</span>
+                                <h4 class="text-xs font-bold text-slate-800">การกำหนดกรอบงบประมาณแผ่นดิน</h4>
+                            </div>
+                            <p class="text-[11px] text-slate-500 mt-0.5">คณะกรรมการประสานงานงบประมาณ (DBCC) กำหนดกรอบเศรษฐกิจมหภาคและการคลังระยะยาว</p>
+                        </div>
+
+                        <!-- Step 2 -->
+                        <div class="relative pl-10">
+                            <div class="absolute left-0 top-1 w-4 h-4 rounded-full bg-indigo-600 border-4 border-white shadow-sm"></div>
+                            <div class="flex items-center gap-2">
+                                <span class="text-xs font-bold text-indigo-600 bg-indigo-50 px-2 py-0.5 rounded">ม.ค. - ก.ค.</span>
+                                <h4 class="text-xs font-bold text-indigo-900">จัดทำคำของบประมาณโดยกระทรวงต่าง ๆ</h4>
+                            </div>
+                            <p class="text-[11px] text-slate-500 mt-0.5">กระทรวงงบประมาณ (DBM) ออกคำสั่งงบประมาณ (Budget Call) เพื่อกลั่นกรองคำขอของหน่วยงานรัฐ</p>
+                        </div>
+
+                        <!-- Step 3 -->
+                        <div class="relative pl-10">
+                            <div class="absolute left-0 top-1 w-4 h-4 rounded-full bg-slate-400 border-4 border-white shadow-sm"></div>
+                            <div class="flex items-center gap-2">
+                                <span class="text-xs font-bold text-slate-500 bg-slate-100 px-2 py-0.5 rounded">กลางปี</span>
+                                <h4 class="text-xs font-bold text-slate-800">จัดทำ National Expenditure Program (NEP)</h4>
+                            </div>
+                            <p class="text-[11px] text-slate-500 mt-0.5">รวบรวมร่างจัดลำดับความสำคัญ เสนอประธานาธิบดีและคณะรัฐมนตรีอนุมัติ</p>
+                        </div>
+
+                        <!-- Step 4 -->
+                        <div class="relative pl-10">
+                            <div class="absolute left-0 top-1 w-4 h-4 rounded-full bg-indigo-600 border-4 border-white shadow-sm"></div>
+                            <div class="flex items-center gap-2">
+                                <span class="text-xs font-bold text-indigo-600 bg-indigo-50 px-2 py-0.5 rounded">ภายใน 30 วัน</span>
+                                <h4 class="text-xs font-bold text-indigo-900 italic">ประธานาธิบดีเสนอร่างต่อสภาคองเกรส (Congress)</h4>
+                            </div>
+                            <p class="text-[11px] text-slate-500 mt-0.5">บังคับโดยรัฐธรรมนูญให้ส่งหลังเปิดประชุมสภาสมัยสามัญ เพื่อความรับผิดชอบทางการคลัง</p>
+                        </div>
+
+                        <!-- Step 5 -->
+                        <div class="relative pl-10">
+                            <div class="absolute left-0 top-1 w-4 h-4 rounded-full bg-slate-400 border-4 border-white shadow-sm"></div>
+                            <div class="flex items-center gap-2">
+                                <span class="text-xs font-bold text-slate-500 bg-slate-100 px-2 py-0.5 rounded">ครึ่งหลังของปี</span>
+                                <h4 class="text-xs font-bold text-slate-800">สภาคองเกรส (Congress) พิจารณาและปรับแก้</h4>
+                            </div>
+                            <p class="text-[11px] text-slate-500 mt-0.5">การอภิปรายรายจ่ายและลำดับสำคัญในชั้นสภาผู้แทนราษฎรและวุฒิสภา</p>
+                        </div>
+
+                        <!-- Step 6 -->
+                        <div class="relative pl-10">
+                            <div class="absolute left-0 top-1 w-4 h-4 rounded-full bg-emerald-500 border-4 border-white shadow-sm"></div>
+                            <div class="flex items-center gap-2">
+                                <span class="text-xs font-bold text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded">ปลายปี</span>
+                                <h4 class="text-xs font-bold text-emerald-800">การประกาศใช้ General Appropriations Act (GAA)</h4>
+                            </div>
+                            <p class="text-[11px] text-slate-500 mt-0.5">สภาผ่านร่าง ประธานาธิบดีลงนาม (และอาจใช้สิทธิยับยั้งบางรายการ - Line-Item Veto)</p>
+                        </div>
+                    </div>
+
+                    <!-- Highlight Warning: Re-enacted Budget -->
+                    <div class="p-4 bg-rose-50 rounded-2xl border border-rose-100 text-xs text-rose-900">
+                        <span class="font-bold flex items-center gap-1.5 text-rose-950 mb-1">
+                            <svg class="w-4 h-4 text-rose-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+                            ความเสี่ยงเรื่องงบประมาณเดิม (Re-enacted Budget Risk):
+                        </span>
+                        กฎหมายฟิลิปปินส์กำหนดว่า หากสภาคองเกรสไม่สามารถผ่านร่างงบประมาณได้ทันก่อนเริ่มปีงบประมาณใหม่ (1 ม.ค.) รัฐบาลจะนำงบประมาณของปีที่แล้วมาบังคับใช้โดยอัตโนมัติ ซึ่งป้องกันสภาวะ Government Shutdown ได้ก็จริง แต่จะส่งผลให้โครงการลงทุนและโครงสร้างพื้นฐานใหม่ๆ ล่าช้าหรือหยุดชะงักลง
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4.3.4 Role of SWF and Sovereign Investment Fund -->
+        <section class="section-card">
+            <div class="p-6 md:p-8 border-b border-slate-100 bg-slate-50/50">
+                <span class="text-xs text-indigo-600 font-bold uppercase tracking-wider">SECTION 4.3.4</span>
+                <h2 class="text-2xl font-bold text-slate-800 mt-1">กองทุนความมั่งคั่งแผ่นดินกับการสนับสนุนงบประมาณ (Sovereign Investment Fund)</h2>
+            </div>
+            <div class="p-6 md:p-8">
+                <p class="text-slate-600 text-sm md:text-base leading-relaxed mb-6">
+                    ฟิลิปปินส์จัดตั้งกองทุนลงทุนภาครัฐแห่งแรกของประเทศคือ <strong class="text-indigo-950">กองทุนการลงทุนมาฮาร์ลิกา (Maharlika Investment Fund: MIF)</strong> บริหารภายใต้ <strong class="text-indigo-950">บริษัท MIC</strong> ตามกฎหมาย <strong class="text-indigo-900">RA No. 11954</strong> โดยมุ่งหวังให้เป็นเครื่องมือกระตุ้นเศรษฐกิจและการลงทุนทางยุทธศาสตร์ในโครงการพื้นฐานขนาดใหญ่
+                </p>
+
+                <!-- Comparison Grid diagram -->
+                <div class="grid md:grid-cols-3 gap-6">
+                    <!-- Philippines (MIF) -->
+                    <div class="p-6 rounded-2xl border-2 border-indigo-600 bg-white shadow-sm relative overflow-hidden flex flex-col justify-between">
+                        <div class="absolute top-0 right-0 px-3 py-1 bg-indigo-600 text-white font-bold text-[9px] uppercase tracking-wider rounded-bl-xl">ฟิลิปปินส์ (MIF)</div>
+                        <div class="space-y-3 mt-2">
+                            <span class="text-xs font-bold text-slate-400 uppercase tracking-widest">Strategic Investment Fund</span>
+                            <h4 class="text-lg font-extrabold text-indigo-950">Maharlika Investment Fund</h4>
+                            <p class="text-xs text-slate-500 leading-relaxed">
+                                มุ่งระดมทุนและนำเงินไปร่วมลงทุนใน <strong class="text-slate-700">Infrastructure, Energy, Agriculture</strong> เพื่อขยายศักยภาพการเติบโตทางอ้อมในระยะยาว
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-100 text-xs font-bold text-rose-600 bg-rose-50 p-2.5 rounded-xl">
+                            ❌ ไม่ใช่แหล่งรายได้ตรงของงบประมาณ (ไม่ใช่ Recurrent Revenue Buffer)
+                        </div>
+                    </div>
+
+                    <!-- Singapore (NIRC) -->
+                    <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50 flex flex-col justify-between">
+                        <div class="space-y-3">
+                            <span class="text-xs font-bold text-slate-400 uppercase tracking-widest">Recurrent Budget Revenue</span>
+                            <h4 class="text-lg font-bold text-slate-800">Singapore (NIRC)</h4>
+                            <p class="text-xs text-slate-500 leading-relaxed">
+                                สิงคโปร์นำรายได้สุทธิจากผลตอบแทนในการลงทุนของทุนสำรองผ่าน <strong class="text-slate-700">GIC, Temasek, MAS</strong> เข้าสู่ระบบงบประมาณประจำปีโดยตรงภายใต้กรอบรัฐธรรมนูญ
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-100 text-xs font-bold text-emerald-600 bg-emerald-50 p-2.5 rounded-xl">
+                            ✅ เติมเงินรายได้ตรงในงบประมาณประจำปีอย่างสม่ำเสมอ
+                        </div>
+                    </div>
+
+                    <!-- Malaysia (GLICs) -->
+                    <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50 flex flex-col justify-between">
+                        <div class="space-y-3">
+                            <span class="text-xs font-bold text-slate-400 uppercase tracking-widest">Dividend Support Model</span>
+                            <h4 class="text-lg font-bold text-slate-800">มาเลเซีย (GLICs)</h4>
+                            <p class="text-xs text-slate-500 leading-relaxed">
+                                พึ่งพากองทุนรัฐวิสาหกิจและบริษัทการลงทุนของรัฐ (<strong class="text-slate-700">Khazanah, Petronas</strong>) ในการโอนเงินปันผลพิเศษช่วยเหลือเพื่อลดแรงตึงเครียดด้านรายได้งบประมาณเป็นครั้งคราว
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-100 text-xs font-bold text-amber-600 bg-amber-50 p-2.5 rounded-xl">
+                            ⚠️ ช่วยโอนปันผลสนับสนุนทางอ้อมแต่มีความสม่ำเสมอปานกลาง
+                        </div>
+                    </div>
+                </div>
+
+                <div class="p-4 bg-slate-50 border border-slate-100 rounded-2xl text-xs text-slate-600 mt-6 leading-relaxed">
+                    <strong class="text-slate-800 block mb-1">บทสรุปความเชื่อมโยงของ MIF:</strong>
+                    ในระยะสั้น MIF ไม่สามารถแบ่งเบาภาระการขาดดุลการคลังแผ่นดินของฟิลิปปินส์ได้โดยตรง แต่หากบริหารกองทุนได้อย่างมีประสิทธิภาพในอนาคต จะสามารถช่วยเพิ่มความสามารถในการผลิตขยายฐานภาษี และลดต้นทุนภาระโครงสร้างพื้นฐานของประเทศผ่านโครงการร่วมทุนภาครัฐ-เอกชน
+                </div>
+            </div>
+        </section>
+
+        <!-- 4.3.5 Fiscal Balance and Debt Dynamics -->
+        <section class="section-card">
+            <div class="p-6 md:p-8 border-b border-slate-100 bg-slate-50/50">
+                <span class="text-xs text-indigo-600 font-bold uppercase tracking-wider">SECTION 4.3.5</span>
+                <h2 class="text-2xl font-bold text-slate-800 mt-1">ฐานะการคลังและพลวัตหนี้สาธารณะ (Fiscal Balance and Debt Dynamics)</h2>
+            </div>
+            
+            <div class="p-6 md:p-8">
+                <div class="grid md:grid-cols-3 gap-8 mb-8 items-center">
+                    <div class="md:col-span-2 space-y-4 text-slate-600 text-sm leading-relaxed">
+                        <p>
+                            ฟิลิปปินส์เผชิญภาวะหนี้สาธารณะต่อจีดีพี (<strong class="text-slate-900">Debt-to-GDP Ratio</strong>) ที่พุ่งสูงขึ้นหลังการระบาดของ Covid-19 จากระดับไม่ถึง 40% ไปอยู่เหนือระดับ 60% ในปัจจุบัน ซึ่งเคลื่อนไหวใกล้เคียงหรือสูงกว่าเส้นอ้างอิงความระมัดระวังทางการคลังที่พึงมี
+                        </p>
+                        <p>
+                            แม้ว่าขีดความสามารถในการจัดเก็บรายได้ (<strong class="text-slate-900">Revenue-to-GDP</strong>) ของฟิลิปปินส์จะค่อนข้างสม่ำเสมอในระดับอาเซียน แต่แรงกดดันสำคัญมาจากโครงสร้างรายจ่ายที่ยืดหยุ่นต่ำ เช่น รายจ่ายประจำ เงินเดือน และค่าใช้จ่ายด้านดอกเบี้ยที่เพิ่มขึ้น ซึ่งอาจเกิดแรงกดดันแบบ <strong class="text-rose-600 font-semibold">Crowding out</strong> ต่อการนำงบประมาณไปใช้ลงทุนด้านสาธารณสุข การศึกษา และการคุ้มครองทางสังคม
+                        </p>
+                    </div>
+                    <!-- Score / Progress -->
+                    <div class="bg-indigo-950 p-6 rounded-2xl text-center text-white border border-slate-800 shadow-xl">
+                        <span class="text-[10px] text-indigo-400 font-bold uppercase tracking-widest block mb-2">ยุทธศาสตร์จัดการหนี้</span>
+                        <div class="text-2xl font-black text-amber-400">Growth-Led Debt Reduction</div>
+                        <p class="text-[11px] text-slate-400 mt-2 leading-relaxed">
+                            เน้นความพยายามกระตุ้น GDP ให้เติบโตสูง เพื่อให้สัดส่วนหนี้สาธารณะต่อ GDP ค่อยๆ ปรับตัวลดลงอย่างเป็นธรรมชาติในระยะปานกลาง
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Table 4.3.1b National Government Fiscal Program, 2024–2028 -->
+                <div class="space-y-3">
+                    <div class="flex justify-between items-center">
+                        <h4 class="text-xs font-bold text-slate-700 uppercase tracking-tight">ตาราง: ประมาณการกรอบการคลังฟิลิปปินส์ 2024–2028 (Cash-based)</h4>
+                        <span class="text-[10px] text-slate-400">(หน่วย: พันล้านเปโซ หรือสัดส่วน % ของ GDP)</span>
+                    </div>
+                    
+                    <div class="overflow-x-auto border border-slate-100 rounded-2xl no-scrollbar">
+                        <table class="w-full text-xs text-left text-slate-500">
+                            <thead class="text-[10px] text-slate-700 uppercase bg-slate-50 border-b border-slate-100">
+                                <tr>
+                                    <th class="px-5 py-4 font-bold">Particulars</th>
+                                    <th class="px-5 py-4 text-center font-bold">2024 Actual</th>
+                                    <th class="px-5 py-4 text-center font-bold">2025 Program</th>
+                                    <th class="px-5 py-4 text-center font-bold bg-indigo-50/50 text-indigo-950">2026 Proj.</th>
+                                    <th class="px-5 py-4 text-center font-bold">2027 Proj.</th>
+                                    <th class="px-5 py-4 text-center font-bold">2028 Proj.</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-100">
+                                <tr class="hover:bg-slate-50/50 transition-colors">
+                                    <td class="px-5 py-3.5 font-bold text-slate-800">Revenues (รายได้)</td>
+                                    <td class="px-5 py-3.5 text-center">4,419.0</td>
+                                    <td class="px-5 py-3.5 text-center">4,520.4</td>
+                                    <td class="px-5 py-3.5 text-center bg-indigo-50/20 text-indigo-900 font-semibold">4,983.4</td>
+                                    <td class="px-5 py-3.5 text-center">5,366.4</td>
+                                    <td class="px-5 py-3.5 text-center">5,914.8</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50/50 transition-colors text-[11px] text-slate-400">
+                                    <td class="px-5 py-2.5 pl-8 italic">-- % of GDP</td>
+                                    <td class="px-5 py-2.5 text-center">16.7%</td>
+                                    <td class="px-5 py-2.5 text-center">15.9%</td>
+                                    <td class="px-5 py-2.5 text-center bg-indigo-50/20 text-indigo-900">16.2%</td>
+                                    <td class="px-5 py-2.5 text-center">16.0%</td>
+                                    <td class="px-5 py-2.5 text-center">16.3%</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50/50 transition-colors">
+                                    <td class="px-5 py-3.5 font-bold text-slate-800">Disbursements (รายจ่าย)</td>
+                                    <td class="px-5 py-3.5 text-center">5,925.4</td>
+                                    <td class="px-5 py-3.5 text-center">6,082.1</td>
+                                    <td class="px-5 py-3.5 text-center bg-indigo-50/20 text-indigo-900 font-semibold">6,630.0</td>
+                                    <td class="px-5 py-3.5 text-center">6,970.2</td>
+                                    <td class="px-5 py-3.5 text-center">7,466.4</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50/50 transition-colors text-[11px] text-slate-400">
+                                    <td class="px-5 py-2.5 pl-8 italic">-- % of GDP</td>
+                                    <td class="px-5 py-2.5 text-center">22.4%</td>
+                                    <td class="px-5 py-2.5 text-center">21.4%</td>
+                                    <td class="px-5 py-2.5 text-center bg-indigo-50/20 text-indigo-900">21.5%</td>
+                                    <td class="px-5 py-2.5 text-center">20.8%</td>
+                                    <td class="px-5 py-2.5 text-center">20.6%</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50/50 transition-colors">
+                                    <td class="px-5 py-3.5 pl-8 text-slate-700">Current Operating Exp. (รายจ่ายปัจจุบัน)</td>
+                                    <td class="px-5 py-3.5 text-center">4,330.2</td>
+                                    <td class="px-5 py-3.5 text-center">4,468.9</td>
+                                    <td class="px-5 py-3.5 text-center bg-indigo-50/20 text-indigo-900">5,020.7</td>
+                                    <td class="px-5 py-3.5 text-center">5,244.9</td>
+                                    <td class="px-5 py-3.5 text-center">5,529.1</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50/50 transition-colors text-amber-700">
+                                    <td class="px-5 py-3.5 pl-12">Interest Payments (ภาระดอกเบี้ย)</td>
+                                    <td class="px-5 py-3.5 text-center">763.3</td>
+                                    <td class="px-5 py-3.5 text-center">848.0</td>
+                                    <td class="px-5 py-3.5 text-center bg-indigo-50/20 font-semibold">950.0</td>
+                                    <td class="px-5 py-3.5 text-center">1,071.4</td>
+                                    <td class="px-5 py-3.5 text-center">1,177.7</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50/50 transition-colors text-indigo-700">
+                                    <td class="px-5 py-3.5 pl-12 font-medium">Capital Outlays (รายจ่ายลงทุน)</td>
+                                    <td class="px-5 py-3.5 text-center">1,588.2</td>
+                                    <td class="px-5 py-3.5 text-center">1,584.5</td>
+                                    <td class="px-5 py-3.5 text-center bg-indigo-50/20 font-semibold">1,580.6</td>
+                                    <td class="px-5 py-3.5 text-center">1,696.6</td>
+                                    <td class="px-5 py-3.5 text-center">1,908.6</td>
+                                </tr>
+                                <tr class="bg-rose-50/30 hover:bg-rose-50/50 text-rose-700 font-bold">
+                                    <td class="px-5 py-4">Deficit (ขาดดุลการคลัง)</td>
+                                    <td class="px-5 py-4 text-center">-1,506.4</td>
+                                    <td class="px-5 py-4 text-center">-1,561.7</td>
+                                    <td class="px-5 py-4 text-center bg-rose-100/40 font-extrabold">-1,646.6</td>
+                                    <td class="px-5 py-4 text-center">-1,603.7</td>
+                                    <td class="px-5 py-4 text-center">-1,551.6</td>
+                                </tr>
+                                <tr class="bg-rose-50/30 hover:bg-rose-50/50 text-rose-700 font-bold text-[11px]">
+                                    <td class="px-5 py-3 pl-8 italic">-- % of GDP</td>
+                                    <td class="px-5 py-3 text-center">-5.7%</td>
+                                    <td class="px-5 py-3 text-center">-5.5%</td>
+                                    <td class="px-5 py-3 text-center bg-rose-100/40 font-extrabold">-5.3%</td>
+                                    <td class="px-5 py-3 text-center">-4.8%</td>
+                                    <td class="px-5 py-3 text-center">-4.3%</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4.3.6 Key Risks -->
+        <section class="section-card">
+            <div class="p-6 md:p-8 border-b border-slate-100 bg-slate-50/50">
+                <span class="text-xs text-indigo-600 font-bold uppercase tracking-wider">SECTION 4.3.6</span>
+                <h2 class="text-2xl font-bold text-slate-800 mt-1">การประเมินความเสี่ยงทางการคลัง (Fiscal Risk Assessment)</h2>
+            </div>
+            
+            <div class="p-6 md:p-8">
+                <!-- Risk Level Indicators -->
+                <div class="grid grid-cols-2 md:grid-cols-5 gap-4 mb-8">
+                    <!-- Risk 1 -->
+                    <div class="p-4 rounded-2xl border border-rose-100 bg-rose-50/30 text-center flex flex-col justify-between min-h-[140px]">
+                        <div>
+                            <span class="text-[9px] text-rose-500 font-bold uppercase tracking-widest block mb-1">Risk 1</span>
+                            <h4 class="text-xs font-bold text-slate-800 leading-tight">High Deficit Risk</h4>
+                        </div>
+                        <div class="mt-4">
+                            <span class="risk-badge bg-rose-600 text-white w-full text-[10px]">สูง (High)</span>
+                        </div>
+                    </div>
+                    <!-- Risk 2 -->
+                    <div class="p-4 rounded-2xl border border-rose-100 bg-rose-50/30 text-center flex flex-col justify-between min-h-[140px]">
+                        <div>
+                            <span class="text-[9px] text-rose-500 font-bold uppercase tracking-widest block mb-1">Risk 2</span>
+                            <h4 class="text-xs font-bold text-slate-800 leading-tight">Growth Dependence</h4>
+                        </div>
+                        <div class="mt-4">
+                            <span class="risk-badge bg-rose-600 text-white w-full text-[10px]">สูง (High)</span>
+                        </div>
+                    </div>
+                    <!-- Risk 3 -->
+                    <div class="p-4 rounded-2xl border border-rose-100 bg-rose-50/30 text-center flex flex-col justify-between min-h-[140px]">
+                        <div>
+                            <span class="text-[9px] text-rose-500 font-bold uppercase tracking-widest block mb-1">Risk 3</span>
+                            <h4 class="text-xs font-bold text-slate-800 leading-tight">Debt Service Risk</h4>
+                        </div>
+                        <div class="mt-4">
+                            <span class="risk-badge bg-rose-600 text-white w-full text-[10px]">สูง (High)</span>
+                        </div>
+                    </div>
+                    <!-- Risk 4 -->
+                    <div class="p-4 rounded-2xl border border-amber-100 bg-amber-50/30 text-center flex flex-col justify-between min-h-[140px]">
+                        <div>
+                            <span class="text-[9px] text-amber-600 font-bold uppercase tracking-widest block mb-1">Risk 4</span>
+                            <h4 class="text-xs font-bold text-slate-800 leading-tight">Execution Risk</h4>
+                        </div>
+                        <div class="mt-4">
+                            <span class="risk-badge bg-amber-500 text-white w-full text-[10px]">ปานกลาง</span>
+                        </div>
+                    </div>
+                    <!-- Risk 5 -->
+                    <div class="p-4 rounded-2xl border border-amber-100 bg-amber-50/30 text-center flex flex-col justify-between min-h-[140px] col-span-2 md:col-span-1">
+                        <div>
+                            <span class="text-[9px] text-amber-600 font-bold uppercase tracking-widest block mb-1">Risk 5</span>
+                            <h4 class="text-xs font-bold text-slate-800 leading-tight">Re-enacted Budget</h4>
+                        </div>
+                        <div class="mt-4">
+                            <span class="risk-badge bg-amber-500 text-white w-full text-[10px]">ปานกลาง</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Technical Details -->
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="space-y-4">
+                        <div class="p-5 bg-slate-50 rounded-2xl border border-slate-100 text-xs text-slate-600 leading-relaxed">
+                            <strong class="text-slate-800 block mb-1 text-sm font-bold">ความขัดแย้งทางการเมืองและเสถียรภาพนโยบาย</strong>
+                            ฟิลิปปินส์เผชิญความเสี่ยงทางการเมืองหลังจากการเริ่มกระบวนการถอดถอน (<strong class="text-slate-900">Impeachment</strong>) ของรองประธานาธิบดี <strong class="text-slate-900">Sara Duterte</strong> ซึ่งทำให้ความตึงเครียดของฝ่ายการเมืองเพิ่มขึ้น แม้จะไม่กระทบทางเศรษฐกิจโดยตรง แต่อาจส่งผลต่อความต่อเนื่องเชิงนโยบาย (Policy Continuity) ในระยะถัดไป
+                        </div>
+                        <div class="p-5 bg-slate-50 rounded-2xl border border-slate-100 text-xs text-slate-600 leading-relaxed">
+                            <strong class="text-slate-800 block mb-1 text-sm font-bold">ความเสี่ยงจากปัจจัยภายนอกแผ่นดิน</strong>
+                            ผลกระทบด้านความผันผวนของราคาพลังงานและความเสี่ยงทางภูมิรัฐศาสตร์โลก อาจกลายเป็นปัจจัยขับเคลื่อนเงินเฟ้อและการบริโภคครัวเรือน ซึ่งจะเพิ่มภาระทางการเงินแฝงให้กับนโยบายอุดหนุนของรัฐ
+                        </div>
+                    </div>
+
+                    <!-- Sovereign Ratings block -->
+                    <div class="bg-slate-900 text-white p-6 rounded-3xl shadow-lg relative overflow-hidden flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-1.5 mb-4">
+                                <span class="w-2.5 h-2.5 rounded-full bg-indigo-500"></span>
+                                <h4 class="text-xs font-bold text-indigo-300 uppercase tracking-widest">Sovereign Credit Ratings</h4>
+                            </div>
+                            <div class="space-y-3.5 my-4">
+                                <div class="flex justify-between items-center border-b border-slate-800 pb-2">
+                                    <span class="text-xs text-slate-400 font-semibold">S&P Global Ratings</span>
+                                    <div class="text-right">
+                                        <span class="text-sm font-black text-white">BBB+</span>
+                                        <span class="text-[10px] text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded ml-1">Stable</span>
+                                    </div>
+                                </div>
+                                <div class="flex justify-between items-center border-b border-slate-800 pb-2">
+                                    <span class="text-xs text-slate-400 font-semibold">Moody’s Ratings</span>
+                                    <div class="text-right">
+                                        <span class="text-sm font-black text-white">Baa2</span>
+                                        <span class="text-[10px] text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded ml-1">Stable</span>
+                                    </div>
+                                </div>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-xs text-slate-400 font-semibold">Fitch Ratings</span>
+                                    <div class="text-right">
+                                        <span class="text-sm font-black text-white">BBB</span>
+                                        <span class="text-[10px] text-rose-400 bg-rose-500/10 px-2 py-0.5 rounded ml-1">Negative</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-[10px] text-slate-400 leading-relaxed mt-4 italic">
+                            *ประเด็นกังวลหลักของสถาบันจัดอันดับเครดิต อยู่ที่ความสามารถของรัฐบาลในการลดการขาดดุลการคลังระยะปานกลาง และประสิทธิผลของการลงทุนด้านโครงสร้างพื้นฐานแผ่นดิน
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4.3.7 Policy Outlook -->
+        <section class="section-card">
+            <div class="p-6 md:p-8 border-b border-slate-100 bg-slate-50/50">
+                <span class="text-xs text-indigo-600 font-bold uppercase tracking-wider">SECTION 4.3.7</span>
+                <h2 class="text-2xl font-bold text-slate-800 mt-1">แนวโน้มนโยบายการคลัง (Policy Outlook)</h2>
+            </div>
+            
+            <div class="p-6 md:p-8">
+                <p class="text-slate-600 text-sm md:text-base leading-relaxed mb-6">
+                    แนวโน้มนโยบายการคลังระยะปานกลางของฟิลิปปินส์จะขึ้นอยู่กับขีดความสามารถในการปฏิบัติตามแผนการควบคุมการขาดดุลอย่างค่อยเป็นค่อยไป (<strong class="text-indigo-950">Gradual Fiscal Consolidation</strong>) เพื่อไม่ให้สัดส่วนหนี้พุ่งทะลุขอบเขตจำกัด โดยมีลำดับความสำคัญในระยะข้างหน้า 3 ประการหลัก:
+                </p>
+
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="p-5 bg-slate-50 rounded-2xl border border-slate-100">
+                        <div class="w-8 h-8 rounded-full bg-indigo-100 flex items-center justify-center font-bold text-indigo-600 mb-3 text-xs">01</div>
+                        <h4 class="font-bold text-slate-800 text-sm mb-2">คุณภาพการลงทุนภาครัฐ</h4>
+                        <p class="text-xs text-slate-500 leading-relaxed">
+                            รักษาคุณภาพของการก่อสร้างโครงสร้างพื้นฐานให้ตรงเวลา หลีกเลี่ยงปัญหาความขัดข้องและการรั่วไหลทางการเมือง เพื่อให้รายจ่ายลงทุนเกิดผลคูณสูงสุดในอนาคต
+                        </p>
+                    </div>
+                    <div class="p-5 bg-slate-50 rounded-2xl border border-slate-100">
+                        <div class="w-8 h-8 rounded-full bg-indigo-100 flex items-center justify-center font-bold text-indigo-600 mb-3 text-xs">02</div>
+                        <h4 class="font-bold text-slate-800 text-sm mb-2">เพิ่มขีดเก็บรายได้แผ่นดิน</h4>
+                        <p class="text-xs text-slate-500 leading-relaxed">
+                            ขยายฐานภาษีอากร เพิ่มประสิทธิภาพการจัดเก็บระบบศุลกากรและภาษีสรรพากร และลดความพึ่งพิงเงินอุดหนุนแบบครั้งคราว (One-Off Revenue)
+                        </p>
+                    </div>
+                    <div class="p-5 bg-slate-50 rounded-2xl border border-slate-100">
+                        <div class="w-8 h-8 rounded-full bg-indigo-100 flex items-center justify-center font-bold text-indigo-600 mb-3 text-xs">03</div>
+                        <h4 class="font-bold text-slate-800 text-sm mb-2">ควบคุมการขาดดุลการคลัง</h4>
+                        <p class="text-xs text-slate-500 leading-relaxed">
+                            ปรับเส้นทางการขาดดุลให้ลงมาสู่กรอบความปลอดภัยตามเป้าหมาย เพื่อพยุงความเชื่อมั่นในสายตาผู้ลงทุนต่างชาติและรักษา Sovereign Rating ไว้อย่างมั่นคง
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Buttons (Updated with Premium 2-Button Layout - Removed Word) -->
+        <section class="mb-12">
+            <div class="cta-container">
+                <div class="cta-glow"></div>
+                <div class="relative z-10 text-center">
+                    <div class="inline-block p-3 bg-white/5 rounded-2xl mb-4 border border-white/10">
+                        <svg class="w-8 h-8 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                        </svg>
+                    </div>
+                    <h2 class="text-2xl md:text-3xl font-black mb-2 tracking-tight">คลังข้อมูลวิจัยนโยบายฟิลิปปินส์</h2>
+                    <p class="text-slate-400 text-xs md:text-sm max-w-2xl mx-auto mb-8 font-light leading-relaxed">
+                        เข้าถึงรายละเอียดและเอกสารบทวิเคราะห์เชิงลึกเกี่ยวกับยุทธศาสตร์งบประมาณ การคลัง และตัวเลขการขาดดุลแผ่นดินของฟิลิปปินส์ เพื่อการนำไปวิจัยประเมินผลอย่างครบถ้วน
+                    </p>
+                    
+                    <div class="flex flex-col md:flex-row items-center justify-center gap-4">
+                        <!-- CTA 1: Philippines PDF (Primary) -->
+                        <a href="https://bblasset.sharepoint.com/:b:/r/sites/EconUpdate_Research/Econ%20Research%20Publication/11.%20ASEANGOV/20260522%20ASEANGOV_Fiscal%20Policy_Section4_3_Philippines.pdf?csf=1&web=1&e=xKdlZ1" 
+                           target="_blank" 
+                           class="btn-cta-primary group">
+                            <svg class="w-5 h-5 mr-2 transition-transform group-hover:scale-110" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                            </svg>
+                            เปิดไฟล์ PDF ฉบับเต็ม
+                        </a>
+
+                        <!-- CTA 2: ASEAN Fundamental Research -->
+                        <a href="https://bblasset.sharepoint.com/sites/EconUpdate_Research/SitePages/ASEAN%20Fundamental%20Research.aspx?e=3C6H9r&share=IQB7xNol5e53T5h3HTZdo6wRAY0mNiYPDwQpnmSPvgyKjZA" 
+                           target="_blank" 
+                           class="btn-cta-secondary group">
+                            <svg class="w-5 h-5 mr-2 transition-transform group-hover:scale-110" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path>
+                            </svg>
+                            ASEAN Research
+                        </a>
+                    </div>
+                    <div class="mt-8 flex items-center justify-center gap-2 text-slate-500 border-t border-slate-800/60 pt-6">
+                        <span class="w-1.5 h-1.5 rounded-full bg-indigo-500 animate-pulse"></span>
+                        <p class="text-[10px] font-bold uppercase tracking-widest">SharePoint Online • BBLAM Econ Research Hub</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="mb-12 text-center">
+            <p class="text-slate-400 text-xs italic font-medium">Philippines Section Summary Report • FY2026 Core Update</p>
+        </footer>
+    </div>
+
+    <!-- JS for Interactive Tab Switching -->
+    <script>
+        function switchBudgetView(view) {
+            const btnApprop = document.getElementById('btn-appropriation');
+            const btnCash = document.getElementById('btn-cashbased');
+            const viewApprop = document.getElementById('view-appropriation');
+            const viewCash = document.getElementById('view-cashbased');
+
+            if (view === 'appropriation') {
+                btnApprop.classList.add('active');
+                btnCash.classList.remove('active');
+                viewApprop.classList.remove('hidden');
+                viewCash.classList.add('hidden');
+            } else {
+                btnCash.classList.add('active');
+                btnApprop.classList.remove('active');
+                viewCash.classList.remove('hidden');
+                viewApprop.classList.add('hidden');
+            }
+        }
+    </script>
+</body>
+</html>
